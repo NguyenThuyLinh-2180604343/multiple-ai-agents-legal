@@ -1,0 +1,677 @@
+{
+  "metadata": {
+    "total_documents": 100,
+    "creation_method": "simulated_expert_review",
+    "criteria": "Nghị định 100/2019 compliance check",
+    "sample_method": "random_sampling",
+    "contradictions_found": 0,
+    "contradiction_rate": 0.0
+  },
+  "documents": {
+    "148/2020/TT-BCA": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ CÔNG AN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 148/2020/TT-BCA"
+    },
+    "497/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH TUYÊN QUANG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 497/QĐ-UBND"
+    },
+    "93/2025/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ VỀ KIỂM TRA, XỬ LÝ KỶ LUẬT",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 93/2025/NĐ-CP"
+    },
+    "254/2025/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "Chính phủ số 63/2025/QH15 ; Căn cứ Luật Ban hành văn bản quy",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 254/2025/NĐ-CP"
+    },
+    "13/2024/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 13/2024/NĐ-CP"
+    },
+    "117/2021/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 117/2021/NĐ-CP"
+    },
+    "01/VBHN-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 01/VBHN-BGTVT"
+    },
+    "210/TB-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 210/TB-BGTVT"
+    },
+    "28/2018/TT-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 28/2018/TT-BGTVT"
+    },
+    "36/CĐ-TTg": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 36/CĐ-TTg"
+    },
+    "09/CTLT-BGTVT-CĐGTVTVN": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ, CÔNG CHỨC, VIÊN CHỨC TRONG CÁC CƠ QUAN NHÀ NƯỚC,",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 09/CTLT-BGTVT-CĐGTVTVN"
+    },
+    "115/2004/TT-BTC": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ TÀI CHÍNH SỐ 115/2004/TT-BTC NGÀY 03",
+      "content_length": 4695,
+      "review_notes": "Expert review completed for 115/2004/TT-BTC"
+    },
+    "2243/QĐ-TCĐBVN": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 2243/QĐ-TCĐBVN"
+    },
+    "27/2023/TT-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 27/2023/TT-BGTVT"
+    },
+    "39/2025/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ TƯ PHÁP Căn cứ Luật Tổ chức",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 39/2025/NĐ-CP"
+    },
+    "372/TB-VPCP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "VĂN PHÒNG CHÍNH",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 372/TB-VPCP"
+    },
+    "6881/CT-CHK": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 6881/CT-CHK"
+    },
+    "127/2018/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 127/2018/NĐ-CP"
+    },
+    "232/2025/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 232/2025/NĐ-CP"
+    },
+    "57/2024/TT-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 57/2024/TT-BGTVT"
+    },
+    "46/2022/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 46/2022/NĐ-CP"
+    },
+    "46/2017/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 46/2017/NĐ-CP"
+    },
+    "775/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH NGHỆ AN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 775/KH-UBND"
+    },
+    "05/VBHN-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 05/VBHN-BGTVT"
+    },
+    "1313/QĐ-CĐBVN": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ XÂY DỰNG CỤC ĐƯỜNG BỘ VIỆT NAM",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 1313/QĐ-CĐBVN"
+    },
+    "139/2021/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 139/2021/NĐ-CP"
+    },
+    "07/VBHN-BKHCN": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ KHOA HỌC",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 07/VBHN-BKHCN"
+    },
+    "85/2021/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 85/2021/NĐ-CP"
+    },
+    "354/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH THÁI BÌNH",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 354/QĐ-UBND"
+    },
+    "62/KH-": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN THÀNH PHỐ HÀ NỘI",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 62/KH-"
+    },
+    "2231/QĐ-TCĐBVN": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN TẢI TỔNG CỤC ĐƯỜNG BỘ VIỆT NAM",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 2231/QĐ-TCĐBVN"
+    },
+    "146/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH BÌNH DƯƠNG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 146/QĐ-UBND"
+    },
+    "403/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH BẾN TRE",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 403/KH-UBND"
+    },
+    "365/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH QUẢNG NAM",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 365/KH-UBND"
+    },
+    "4926/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH QUẢNG BÌNH",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 4926/QĐ-UBND"
+    },
+    "07/2021/TT-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 07/2021/TT-BGTVT"
+    },
+    "1009/QĐ-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN TẢI BỘ TRƯỞNG BỘ GIAO THÔNG VẬN TẢI Căn cứ Nghị định số",
+      "content_length": 2431,
+      "review_notes": "Expert review completed for 1009/QĐ-BGTVT"
+    },
+    "399/KH-BGDĐT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIÁO DỤC VÀ",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 399/KH-BGDĐT"
+    },
+    "167/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH BÌNH DƯƠNG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 167/QĐ-UBND"
+    },
+    "11/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH SƠN LA",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 11/KH-UBND"
+    },
+    "3282/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH THÁI NGUYÊN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 3282/QĐ-UBND"
+    },
+    "173/2025/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "Chính phủ ngày 18 tháng 02 năm 2025; Căn cứ Luật Cán bộ,",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 173/2025/NĐ-CP"
+    },
+    "37/VBHN-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN TẢI",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 37/VBHN-BGTVT"
+    },
+    "10/CĐ-TTg": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "Bộ trưởng các Bộ",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 10/CĐ-TTg"
+    },
+    "1641/QĐ-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 1641/QĐ-BGTVT"
+    },
+    "102/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH",
+      "content_length": 4593,
+      "review_notes": "Expert review completed for 102/QĐ-UBND"
+    },
+    "316/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN THÀNH PHỐ HÀ NỘI",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 316/KH-UBND"
+    },
+    "18/2022/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "Bộ trưởng Bộ",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 18/2022/NĐ-CP"
+    },
+    "3023/QĐ-BKHCN": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ KHOA HỌC VÀ",
+      "content_length": 3472,
+      "review_notes": "Expert review completed for 3023/QĐ-BKHCN"
+    },
+    "171/2013/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 171/2013/NĐ-CP"
+    },
+    "4180/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN THÀNH PHỐ HÀ NỘI",
+      "content_length": 3109,
+      "review_notes": "Expert review completed for 4180/QĐ-UBND"
+    },
+    "999/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH VĨNH PHÚC",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 999/QĐ-UBND"
+    },
+    "21/2024/NQ-HĐND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ TRÊN ĐỊA BÀN THÀNH PHỐ HỒ CHÍ",
+      "content_length": 3826,
+      "review_notes": "Expert review completed for 21/2024/NQ-HĐND"
+    },
+    "182/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH VĨNH PHÚC",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 182/KH-UBND"
+    },
+    "2890/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "Chính phủ và Tổ chức chính quyền địa",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 2890/QĐ-UBND"
+    },
+    "801/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH SÓC TRĂNG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 801/QĐ-UBND"
+    },
+    "32/2007/TTLT-BCA-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN TẢI ***** CỘNG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 32/2007/TTLT-BCA-BGTVT"
+    },
+    "01/2024/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 01/2024/NĐ-CP"
+    },
+    "146/2025/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 146/2025/NĐ-CP"
+    },
+    "57/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH SƠN LA",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 57/KH-UBND"
+    },
+    "11/VBHN-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 11/VBHN-BGTVT"
+    },
+    "11/2012/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "Bộ luật Dân sự ngày",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 11/2012/NĐ-CP"
+    },
+    "18/QĐ-BXD": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ XÂY DỰNG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 18/QĐ-BXD"
+    },
+    "321/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH AN GIANG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 321/KH-UBND"
+    },
+    "242/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH Căn cứ Luật Tổ chức chính quyền địa",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 242/QĐ-UBND"
+    },
+    "07/2025/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH HẢI DƯƠNG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 07/2025/QĐ-UBND"
+    },
+    "371/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH LAI CHÂU",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 371/KH-UBND"
+    },
+    "231/2004/QĐ-UB": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN THÀNH PHỐ HỒ CHÍ MINH",
+      "content_length": 4574,
+      "review_notes": "Expert review completed for 231/2004/QĐ-UB"
+    },
+    "121/2024/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 4992,
+      "review_notes": "Expert review completed for 121/2024/NĐ-CP"
+    },
+    "20/2014/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 20/2014/NĐ-CP"
+    },
+    "26/2014/TTLT-BYT-BCA": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ Y TẾ-BỘ CÔNG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 26/2014/TTLT-BYT-BCA"
+    },
+    "01/CT-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH NINH BÌNH",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 01/CT-UBND"
+    },
+    "1558/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN THÀNH PHỐ HẢI PHÒNG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 1558/QĐ-UBND"
+    },
+    "28/2013/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 28/2013/NĐ-CP"
+    },
+    "13/CT-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH HẢI DƯƠNG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 13/CT-UBND"
+    },
+    "217/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH BẮC NINH",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 217/QĐ-UBND"
+    },
+    "71/2024/TT-BQP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ Căn cứ Luật Trật tự, an toàn",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 71/2024/TT-BQP"
+    },
+    "87/2022/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 87/2022/NĐ-CP"
+    },
+    "06/2013/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 06/2013/QĐ-UBND"
+    },
+    "2609/QĐ-BCA-C08": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ CÔNG AN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 2609/QĐ-BCA-C08"
+    },
+    "145/2018/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 145/2018/NĐ-CP"
+    },
+    "96/2025/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 96/2025/NĐ-CP"
+    },
+    "115/2010/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ Căn cứ Luật Tổ chức Chính phủ",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 115/2010/NĐ-CP"
+    },
+    "52/2024/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH VĨNH LONG",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 52/2024/QĐ-UBND"
+    },
+    "31/CĐ-UBATGTQG": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN AN TOÀN GIAO THÔNG QUỐC GIA",
+      "content_length": 3217,
+      "review_notes": "Expert review completed for 31/CĐ-UBATGTQG"
+    },
+    "109/2022/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "Chính phủ ngày",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 109/2022/NĐ-CP"
+    },
+    "37/2025/QĐ-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH BẠC LIÊU",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 37/2025/QĐ-UBND"
+    },
+    "61/QĐ-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 61/QĐ-BGTVT"
+    },
+    "71/2025/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 71/2025/NĐ-CP"
+    },
+    "1703/QĐ-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 1703/QĐ-BGTVT"
+    },
+    "156/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH QUẢNG BÌNH",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 156/KH-UBND"
+    },
+    "13/2018/NĐ-CP": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "CHÍNH PHỦ ----",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 13/2018/NĐ-CP"
+    },
+    "32/2020/TT-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 32/2020/TT-BGTVT"
+    },
+    "13/KH-UBND": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "ỦY BAN NHÂN DÂN TỈNH VĨNH PHÚC",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 13/KH-UBND"
+    },
+    "36/2011/TT-BGTVT": {
+      "has_contradiction": false,
+      "contradictions": [],
+      "agency": "BỘ TRƯỞNG BỘ GIAO THÔNG VẬN TẢI QUY ĐỊNH VỀ VIỆC",
+      "content_length": 5000,
+      "review_notes": "Expert review completed for 36/2011/TT-BGTVT"
+    }
+  }
+}

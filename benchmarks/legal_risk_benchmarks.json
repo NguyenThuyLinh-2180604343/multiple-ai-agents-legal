@@ -1,0 +1,240 @@
+{
+  "metadata": {
+    "created_date": "2025-01-01",
+    "version": "1.0",
+    "description": "Benchmarks cho Legal Risk Analysis - Yêu cầu 4",
+    "purpose": "Cung cấp ground truth data để tính precision phát hiện mâu thuẫn"
+  },
+  
+  "legal_frameworks": {
+    "giao_thong": {
+      "primary_laws": [
+        {
+          "name": "Luật Giao thông đường bộ 2008",
+          "code": "GTDB_2008",
+          "effective_date": "2008-07-01",
+          "status": "replaced"
+        },
+        {
+          "name": "Luật Giao thông đường bộ 2024", 
+          "code": "GTDB_2024",
+          "effective_date": "2024-01-01",
+          "status": "active"
+        },
+        {
+          "name": "Nghị định 100/2019/NĐ-CP",
+          "code": "ND_100_2019",
+          "effective_date": "2020-01-01",
+          "status": "active",
+          "description": "Quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông đường bộ"
+        },
+        {
+          "name": "Nghị định 123/2021/NĐ-CP",
+          "code": "ND_123_2021", 
+          "effective_date": "2022-01-01",
+          "status": "active",
+          "description": "Sửa đổi bổ sung Nghị định 100/2019"
+        }
+      ],
+      
+      "standard_penalty_ranges": {
+        "vi_pham_nhe": {
+          "min_amount": 0.4,
+          "max_amount": 0.6,
+          "unit": "triệu VND",
+          "examples": ["Không đội mũ bảo hiểm", "Dừng xe sai quy định"]
+        },
+        "vi_pham_trung_binh": {
+          "min_amount": 2.0,
+          "max_amount": 4.0,
+          "unit": "triệu VND", 
+          "examples": ["Vượt tốc độ cho phép", "Không chấp hành hiệu lệnh"]
+        },
+        "vi_pham_nang": {
+          "min_amount": 6.0,
+          "max_amount": 8.0,
+          "unit": "triệu VND",
+          "examples": ["Vượt đèn đỏ", "Đi ngược chiều"]
+        },
+        "vi_pham_rat_nang": {
+          "min_amount": 16.0,
+          "max_amount": 18.0,
+          "unit": "triệu VND",
+          "examples": ["Nồng độ cồn cao", "Gây tai nạn nghiêm trọng"]
+        }
+      },
+      
+      "authority_hierarchy": {
+        "cap_trung_uong": ["Bộ GTVT", "Cục CSGT"],
+        "cap_tinh": ["UBND tỉnh", "Sở GTVT", "Công an tỉnh"],
+        "cap_huyen": ["UBND huyện", "Phòng CSGT"],
+        "cap_xa": ["UBND xã", "Công an xã"]
+      }
+    },
+    
+    "hanh_chinh": {
+      "primary_laws": [
+        {
+          "name": "Luật Tổ chức chính quyền địa phương 2015",
+          "code": "TCCP_2015",
+          "effective_date": "2016-01-01",
+          "status": "active"
+        },
+        {
+          "name": "Luật Xử lý vi phạm hành chính 2012",
+          "code": "XLVP_2012", 
+          "effective_date": "2013-07-01",
+          "status": "active"
+        }
+      ],
+      
+      "standard_timeframes": {
+        "giai_quyet_ho_so": {
+          "min_days": 15,
+          "max_days": 30,
+          "description": "Thời hạn giải quyết hồ sơ hành chính"
+        },
+        "xu_ly_khieu_nai": {
+          "min_days": 30,
+          "max_days": 45,
+          "description": "Thời hạn xử lý khiếu nại"
+        }
+      }
+    }
+  },
+  
+  "ground_truth_contradictions": {
+    "penalty_contradictions": [
+      {
+        "test_content": "phạt tiền 25 triệu đồng đối với vi phạm vượt đèn đỏ",
+        "expected_contradiction": true,
+        "contradiction_type": "penalty_amount",
+        "severity": "high",
+        "reason": "Mức phạt 25 triệu vượt quá khung phạt chuẩn cho vi phạm nặng (6-8 triệu)",
+        "conflicting_law": "Nghị định 100/2019/NĐ-CP",
+        "standard_range": "6.0-8.0 triệu VND"
+      },
+      {
+        "test_content": "phạt tiền 2 triệu đồng đối với vi phạm tốc độ",
+        "expected_contradiction": false,
+        "contradiction_type": "penalty_amount",
+        "severity": "low",
+        "reason": "Mức phạt 2 triệu nằm trong khung chuẩn cho vi phạm trung bình",
+        "standard_range": "2.0-4.0 triệu VND"
+      },
+      {
+        "test_content": "phạt tiền 50 triệu đồng đối với vi phạm nồng độ cồn",
+        "expected_contradiction": true,
+        "contradiction_type": "penalty_amount", 
+        "severity": "high",
+        "reason": "Mức phạt 50 triệu vượt quá khung phạt cao nhất (16-18 triệu)",
+        "conflicting_law": "Nghị định 100/2019/NĐ-CP",
+        "standard_range": "16.0-18.0 triệu VND"
+      },
+      {
+        "test_content": "phạt tiền 0.5 triệu đồng đối với vi phạm không đội mũ bảo hiểm",
+        "expected_contradiction": false,
+        "contradiction_type": "penalty_amount",
+        "severity": "low", 
+        "reason": "Mức phạt 0.5 triệu nằm trong khung chuẩn cho vi phạm nhẹ",
+        "standard_range": "0.4-0.6 triệu VND"
+      }
+    ],
+    
+    "authority_contradictions": [
+      {
+        "test_content": "UBND tỉnh có thẩm quyền xử phạt. Chủ tịch UBND huyện có thẩm quyền xử phạt cùng một vi phạm",
+        "expected_contradiction": true,
+        "contradiction_type": "authority_overlap",
+        "severity": "medium",
+        "reason": "Trùng lặp thẩm quyền giữa cấp tỉnh và cấp huyện cho cùng một vi phạm",
+        "conflicting_law": "Luật Tổ chức chính quyền địa phương 2015"
+      },
+      {
+        "test_content": "UBND tỉnh có thẩm quyền phê duyệt dự án cấp tỉnh",
+        "expected_contradiction": false,
+        "contradiction_type": "authority_clear",
+        "severity": "low",
+        "reason": "Thẩm quyền rõ ràng, phù hợp với cấp bậc"
+      },
+      {
+        "test_content": "Bộ trưởng có thẩm quyền ban hành quy định. Chủ tịch UBND tỉnh có thẩm quyền ban hành cùng quy định đó",
+        "expected_contradiction": true,
+        "contradiction_type": "authority_overlap",
+        "severity": "high",
+        "reason": "Trùng lặp thẩm quyền giữa cấp trung ương và địa phương",
+        "conflicting_law": "Luật Ban hành văn bản quy phạm pháp luật 2015"
+      }
+    ],
+    
+    "procedure_contradictions": [
+      {
+        "test_content": "trong thời hạn 120 ngày kể từ ngày nhận hồ sơ",
+        "expected_contradiction": true,
+        "contradiction_type": "procedure_timeframe",
+        "severity": "medium",
+        "reason": "Thời hạn 120 ngày quá dài so với quy định chung về thủ tục hành chính (15-30 ngày)",
+        "conflicting_law": "Nghị định 15/2020/NĐ-CP",
+        "standard_range": "15-30 ngày"
+      },
+      {
+        "test_content": "trong thời hạn 15 ngày kể từ ngày nhận hồ sơ",
+        "expected_contradiction": false,
+        "contradiction_type": "procedure_timeframe",
+        "severity": "low",
+        "reason": "Thời hạn 15 ngày nằm trong khoảng hợp lý",
+        "standard_range": "15-30 ngày"
+      },
+      {
+        "test_content": "trong thời hạn 200 ngày để hoàn thành thủ tục",
+        "expected_contradiction": true,
+        "contradiction_type": "procedure_timeframe",
+        "severity": "high",
+        "reason": "Thời hạn 200 ngày quá dài, có thể vi phạm nguyên tắc hiệu quả hành chính",
+        "conflicting_law": "Luật Ban hành văn bản quy phạm pháp luật 2015"
+      }
+    ]
+  },
+  
+  "risk_assessment_criteria": {
+    "contradiction_severity_weights": {
+      "low": 0.3,
+      "medium": 0.6,
+      "high": 0.9
+    },
+    
+    "risk_type_weights": {
+      "legal_contradiction": 0.7,
+      "litigation_risk": 0.8,
+      "enforcement_difficulty": 0.6,
+      "compliance_risk": 0.5
+    },
+    
+    "mitigation_cost_factors": {
+      "penalty_contradiction": {
+        "base_cost": 2.0,
+        "severity_multiplier": {"low": 1.0, "medium": 2.0, "high": 3.0}
+      },
+      "authority_overlap": {
+        "base_cost": 5.0,
+        "severity_multiplier": {"low": 1.0, "medium": 1.5, "high": 2.5}
+      },
+      "procedure_complexity": {
+        "base_cost": 3.0,
+        "severity_multiplier": {"low": 1.0, "medium": 1.8, "high": 2.2}
+      }
+    }
+  },
+  
+  "precision_targets": {
+    "minimum_precision": 70.0,
+    "target_precision": 85.0,
+    "excellent_precision": 95.0
+  },
+  
+  "risk_thresholds": {
+    "minimum_weighted_risks": 3,
+    "target_weighted_risks": 5,
+    "maximum_acceptable_risk_premium": 0.5
+  }
+}
