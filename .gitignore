@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+venv311/
+
+# VS Code
+.vscode/
+
+# Local / generated folders
+ai_agents/
+crawler/
+preprocess/
+economic_analysis/
