@@ -9,8 +9,8 @@ venv311/
 # VS Code
 .vscode/
 
-# Local / generated folders
-ai_agents/
-crawler/
-preprocess/
-economic_analysis/
+# macOS
+.DS_Store
+
+# Embedded repo
+multiple-ai-agents-legal/
