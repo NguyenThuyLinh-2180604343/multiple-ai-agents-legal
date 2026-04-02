@@ -14,19 +14,19 @@
         "penalties": [],
         "fees": [],
         "keywords": [
-          "đường bộ",
-          "chất lượng",
           "hiệu quả",
-          "giảm tai nạn",
-          "lái xe",
-          "vận tải",
-          "phương tiện",
-          "xe máy",
-          "giao thông",
-          "ô tô",
           "an toàn",
+          "vận tải",
+          "đường bộ",
+          "lái xe",
+          "xe máy",
+          "ô tô",
+          "giao thông",
+          "nâng cao",
+          "giảm tai nạn",
           "vi phạm",
-          "nâng cao"
+          "chất lượng",
+          "phương tiện"
         ]
       },
       "cost_analysis": {
@@ -138,17 +138,17 @@
         "penalties": [],
         "fees": [],
         "keywords": [
+          "vận tải",
           "đường bộ",
           "lái xe",
-          "vận tải",
-          "phương tiện",
-          "đăng ký",
+          "xe máy",
+          "ô tô",
+          "đào tạo",
           "giao thông",
           "kiểm định",
-          "ô tô",
-          "xe máy",
-          "đào tạo",
-          "vi phạm"
+          "vi phạm",
+          "đăng ký",
+          "phương tiện"
         ]
       },
       "cost_analysis": {
@@ -260,12 +260,12 @@
         "penalties": [],
         "fees": [],
         "keywords": [
-          "đầu tư",
-          "đường bộ",
           "hiệu quả",
           "vận tải",
+          "đường bộ",
+          "đào tạo",
           "giao thông",
-          "đào tạo"
+          "đầu tư"
         ]
       },
       "cost_analysis": {

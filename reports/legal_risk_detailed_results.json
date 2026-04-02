@@ -1,0 +1,210 @@
+[
+  {
+    "document_info": {
+      "number": "93/2025/NĐ-CP",
+      "agency": "CHÍNH PHỦ VỀ KIỂM TRA, XỬ LÝ KỶ LUẬT",
+      "field": "Giao thông",
+      "effective_date": "26/04/2025"
+    },
+    "contradictions": [],
+    "legal_risks": [
+      {
+        "risk_id": "LITIGATION_001",
+        "risk_type": "litigation_risk",
+        "description": "Rủi ro kiện tụng từ 13 yếu tố nguy cơ",
+        "probability": 0.8,
+        "impact_score": 9.0,
+        "weight": 0.7,
+        "mitigation_cost": 26.0,
+        "enforcement_difficulty": "high"
+      }
+    ],
+    "risk_summary": {
+      "contradictions": {
+        "total_contradictions": 0,
+        "by_severity": {},
+        "by_type": {}
+      },
+      "risks": {
+        "total_risks": 1,
+        "by_type": {
+          "litigation_risk": 1
+        },
+        "by_weight": {
+          "high": 1,
+          "medium": 0,
+          "low": 0
+        },
+        "average_probability": 0.8,
+        "average_impact": 9.0
+      },
+      "overall_risk_level": "medium"
+    },
+    "economic_impact": {
+      "original_baseline": 21.75,
+      "baseline_source": "requirement3_cost_analysis",
+      "legal_risk_premium": 10.875,
+      "total_mitigation_cost": 26.0,
+      "adjusted_baseline": 58.625,
+      "risk_premium_rate": 0.5,
+      "weighted_risk_score": 5.04,
+      "cost_increase_percentage": 169.54022988505747,
+      "requirement3_integration": {
+        "cost_analysis_available": true,
+        "benefit_analysis_available": true,
+        "scenarios_available": true,
+        "total_benefits": 91.8
+      }
+    },
+    "recommendations": [
+      "Ưu tiên giảm thiểu 1 rủi ro cao với tổng chi phí 26.0 triệu VND",
+      "Chi phí tăng 169.5% do rủi ro pháp lý - cần đánh giá lại tính khả thi"
+    ]
+  },
+  {
+    "document_info": {
+      "number": "576/BC-CP",
+      "agency": "CHÍNH PHỦ ----",
+      "field": "Giao thông",
+      "effective_date": "30/09/2024"
+    },
+    "contradictions": [],
+    "legal_risks": [
+      {
+        "risk_id": "LITIGATION_001",
+        "risk_type": "litigation_risk",
+        "description": "Rủi ro kiện tụng từ 1 yếu tố nguy cơ",
+        "probability": 0.2,
+        "impact_score": 6.0,
+        "weight": 0.7,
+        "mitigation_cost": 14.0,
+        "enforcement_difficulty": "high"
+      },
+      {
+        "risk_id": "ENFORCEMENT_001",
+        "risk_type": "enforcement_difficulty",
+        "description": "Rủi ro khó thi hành: 4 chỉ báo, độ phức tạp 0.0",
+        "probability": 0.6,
+        "impact_score": 7.6,
+        "weight": 0.6,
+        "mitigation_cost": 17.0,
+        "enforcement_difficulty": "medium"
+      }
+    ],
+    "risk_summary": {
+      "contradictions": {
+        "total_contradictions": 0,
+        "by_severity": {},
+        "by_type": {}
+      },
+      "risks": {
+        "total_risks": 2,
+        "by_type": {
+          "litigation_risk": 1,
+          "enforcement_difficulty": 1
+        },
+        "by_weight": {
+          "high": 1,
+          "medium": 1,
+          "low": 0
+        },
+        "average_probability": 0.4,
+        "average_impact": 6.8
+      },
+      "overall_risk_level": "low"
+    },
+    "economic_impact": {
+      "original_baseline": 322.34999999999997,
+      "baseline_source": "requirement3_cost_analysis",
+      "legal_risk_premium": 115.27235999999998,
+      "total_mitigation_cost": 31.0,
+      "adjusted_baseline": 468.62235999999996,
+      "risk_premium_rate": 0.3576,
+      "weighted_risk_score": 3.5759999999999996,
+      "cost_increase_percentage": 45.37687606638747,
+      "requirement3_integration": {
+        "cost_analysis_available": true,
+        "benefit_analysis_available": true,
+        "scenarios_available": true,
+        "total_benefits": 119.85
+      }
+    },
+    "recommendations": [
+      "Ưu tiên giảm thiểu 1 rủi ro cao với tổng chi phí 14.0 triệu VND",
+      "Chi phí tăng 45.4% - cần lập kế hoạch ngân sách bổ sung"
+    ]
+  },
+  {
+    "document_info": {
+      "number": "1555/QĐ-BGTVT",
+      "agency": "BỘ GIAO THÔNG VẬN",
+      "field": "Giao thông",
+      "effective_date": "25/11/2022"
+    },
+    "contradictions": [],
+    "legal_risks": [
+      {
+        "risk_id": "LITIGATION_001",
+        "risk_type": "litigation_risk",
+        "description": "Rủi ro kiện tụng từ 1 yếu tố nguy cơ",
+        "probability": 0.2,
+        "impact_score": 6.0,
+        "weight": 0.7,
+        "mitigation_cost": 14.0,
+        "enforcement_difficulty": "high"
+      },
+      {
+        "risk_id": "ENFORCEMENT_001",
+        "risk_type": "enforcement_difficulty",
+        "description": "Rủi ro khó thi hành: 1 chỉ báo, độ phức tạp 0.2",
+        "probability": 0.35,
+        "impact_score": 6.1,
+        "weight": 0.6,
+        "mitigation_cost": 13.25,
+        "enforcement_difficulty": "medium"
+      }
+    ],
+    "risk_summary": {
+      "contradictions": {
+        "total_contradictions": 0,
+        "by_severity": {},
+        "by_type": {}
+      },
+      "risks": {
+        "total_risks": 2,
+        "by_type": {
+          "litigation_risk": 1,
+          "enforcement_difficulty": 1
+        },
+        "by_weight": {
+          "high": 1,
+          "medium": 1,
+          "low": 0
+        },
+        "average_probability": 0.275,
+        "average_impact": 6.05
+      },
+      "overall_risk_level": "low"
+    },
+    "economic_impact": {
+      "original_baseline": 21.75,
+      "baseline_source": "requirement3_cost_analysis",
+      "legal_risk_premium": 4.613175,
+      "total_mitigation_cost": 27.25,
+      "adjusted_baseline": 53.613175,
+      "risk_premium_rate": 0.2121,
+      "weighted_risk_score": 2.121,
+      "cost_increase_percentage": 146.49735632183908,
+      "requirement3_integration": {
+        "cost_analysis_available": true,
+        "benefit_analysis_available": true,
+        "scenarios_available": true,
+        "total_benefits": 91.8
+      }
+    },
+    "recommendations": [
+      "Ưu tiên giảm thiểu 1 rủi ro cao với tổng chi phí 14.0 triệu VND",
+      "Chi phí tăng 146.5% do rủi ro pháp lý - cần đánh giá lại tính khả thi"
+    ]
+  }
+]
